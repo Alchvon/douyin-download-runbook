@@ -1,0 +1,34 @@
+link:
+  - "<作者主页网址>"
+path: "D:/DouyinDownloads/<作者名>-试运行"
+mode:
+  - post
+number:
+  post: 5
+thread: 1
+retry_times: 2
+rate_limit: 1
+proxy: ""
+database: true
+database_path: "trial-task.db"
+download_pinned: false
+increase:
+  post: false
+folderstyle: false
+filename_template: "{date}_{id}"
+music: false
+cover: false
+avatar: false
+json: false
+comments:
+  enabled: false
+transcript:
+  enabled: false
+notifications:
+  enabled: false
+auto_cookie: false
+cookies: {}
+browser_fallback:
+  enabled: false
+progress:
+  quiet_logs: false

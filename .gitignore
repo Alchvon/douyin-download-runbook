@@ -1,0 +1,33 @@
+# Credentials and local task configs
+.cookies.json
+config/cookies.json
+config*.yml
+config*.yaml
+trial-*.yml
+trial-*.yaml
+!overlay/trial-template.yml
+*.local.yml
+*.local.yaml
+
+# Downloads and databases
+Downloaded/
+downloads/
+outputs/
+*.mp4
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
